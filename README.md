@@ -2,6 +2,8 @@
 
 Static website built from the Figma file **AESTHE Page** (desktop 1920px + mobile 390px).
 
+**Live site:** https://itztomitox.github.io/aesthe-site/
+
 ## Pages
 - `index.html` — Home
 - `about.html` — About Us
