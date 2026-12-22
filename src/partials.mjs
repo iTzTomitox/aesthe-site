@@ -59,15 +59,15 @@ export function footer() {
       <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="contact.html">Contact Us</a>
     </nav>
     <div class="footer__social">
-      <a href="#" aria-label="Instagram"><img src="${A}instagram.svg" alt="" width="32" height="32"></a>
-      <a href="#" aria-label="LinkedIn"><img src="${A}linkedin.svg" alt="" width="32" height="32"></a>
-      <a href="#" aria-label="Facebook"><img src="${A}facebook.svg" alt="" width="32" height="32"></a>
-      <a href="#" aria-label="Twitter"><img src="${A}twitter.svg" alt="" width="32" height="32"></a>
+      <a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener" aria-label="Instagram"><img src="${A}instagram.svg" alt="" width="32" height="32"></a>
+      <a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="${A}linkedin.svg" alt="" width="32" height="32"></a>
+      <a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener" aria-label="Facebook"><img src="${A}facebook.svg" alt="" width="32" height="32"></a>
+      <a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener" aria-label="Twitter"><img src="${A}twitter.svg" alt="" width="32" height="32"></a>
     </div>
   </div>
   <div class="footer__line"></div>
   <div class="footer__bottom container">
-    <div class="footer__legal"><a href="#">Terms Of Use</a><a href="#">Privacy Policy</a></div>
+    <div class="footer__legal"><a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener">Terms Of Use</a><a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener">Privacy Policy</a></div>
     <p class="footer__copy">Copyright © 2026 AESTHÉ. All Rights Reserved</p>
   </div>
   <div class="footer__credit container">
