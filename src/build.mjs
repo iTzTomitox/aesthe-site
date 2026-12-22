@@ -18,7 +18,7 @@ const out = (file, html) => {
 const WHY = [
   ['accompaniment', 'Personalized Accompaniment', 'A dedicated coordinator guides you before, during and after your procedure.'],
   ['experts', 'Certified Experts', 'Surgeons with international certifications and continuous training.'],
-  ['care', 'Human and Professional Care', 'We listen, we explain and we respect your times and decisions.'],
+  ['care', 'Human and Professional Care', 'We listen, we explain and we respect your time and decisions.'],
   ['technology', 'State-of-the-art technology', 'Certified operating rooms and cutting-edge surgical protocols.'],
 ];
 
@@ -29,7 +29,7 @@ out('index.html', layout({
   active: 'home',
   bodyClass: 'page-home',
   body: `
-<section class="home-hero" style="background-image:url(${A}bg-home.png)">
+<section class="home-hero" style="background-image:url(${A}bg-home.webp)">
   <div class="container home-hero__content">
     <h1 class="home-hero__title">Excellence in Plastic Surgery</h1>
     <p class="home-hero__subtitle">We transform lives with natural results</p>
@@ -44,11 +44,11 @@ out('index.html', layout({
 
 <section class="home-about" id="about">
   <div class="container home-about__grid">
-    <img class="home-about__img rounded" src="${A}about-team.png" alt="The AESTHÉ medical team in the clinic" loading="lazy">
+    <img class="home-about__img rounded" src="${A}about-team.webp" alt="The AESTHÉ medical team in the clinic" loading="lazy">
     <div class="home-about__text">
       <h2 class="h2">About Us</h2>
       <p class="lead">15 years of experience</p>
-      <p>Founded in 2008, AESTHE Medical has established itself as a leader in plastic surgery and aesthetic medicine. Our team of specialists has international certifications and over 15 years of combined experience.  In our certified facilities, we utilize cutting-edge technology and follow state-of-the-art surgical protocols to ensure optimal results and maximum patient safety.</p>
+      <p>Founded in 2008, AESTHÉ Medical has established itself as a leader in plastic surgery and aesthetic medicine. Our team of specialists has international certifications and over 15 years of experience. In our certified facilities, we utilize cutting-edge technology and follow state-of-the-art surgical protocols to ensure optimal results and maximum patient safety.</p>
       <a class="btn btn--outline" href="contact.html#form">Talk to a Specialist</a>
     </div>
   </div>
@@ -61,13 +61,13 @@ out('index.html', layout({
       </ul>
       <a class="btn btn--outline home-why__btn" href="contact.html#form">Ready for a Change?</a>
     </div>
-    <img class="home-why__img rounded" src="${A}why-image.png" alt="Surgeon holding a breast implant in the operating room" loading="lazy">
+    <img class="home-why__img rounded" src="${A}why-image.webp" alt="Surgeon holding a breast implant in the operating room" loading="lazy">
   </div>
 </section>
 
-<section class="home-services" style="background-image:url(${A}bg-services.png)">
+<section class="home-services" style="background-image:url(${A}bg-services.webp)">
   <div class="container home-services__grid">
-    <h2 class="h2 home-services__title">Our Service</h2>
+    <h2 class="h2 home-services__title">Our Services</h2>
     <div class="home-services__cards">
       ${SERVICES.map((s) => serviceCard(s)).join('\n      ')}
     </div>
@@ -120,13 +120,13 @@ out('about.html', layout({
         <a class="btn btn--tan" href="services.html">Explore Our Services</a>
       </div>
     </div>
-    <img class="split__img rounded" src="${A}about-team.png" alt="The AESTHÉ medical team">
+    <img class="split__img rounded" src="${A}about-team.webp" alt="The AESTHÉ medical team">
   </div>
 </section>
 
 <section class="section">
   <div class="container split">
-    <img class="split__img rounded" src="${A}clinic-illustration.png" alt="The AESTHÉ clinic building" loading="lazy">
+    <img class="split__img rounded" src="${A}clinic-illustration.webp" alt="The AESTHÉ clinic building" loading="lazy">
     <div class="split__text stack-20">
       <h2 class="h2">Our Story</h2>
       <p class="lead">From a small clinic to a reference center</p>
@@ -170,7 +170,7 @@ out('about.html', layout({
     <div class="heading"><h2 class="h2">Meet our specialists</h2><p class="lead">The people who will take care of you</p></div>
     <div class="team">
       ${TEAM.map(([img, n, r, b]) => `<div class="team-card">
-        <img class="team-card__avatar" src="${A}${img}.png" alt="${esc(n)}" width="120" height="120" loading="lazy">
+        <img class="team-card__avatar" src="${A}${img}.webp" alt="${esc(n)}" width="120" height="120" loading="lazy">
         <p class="team-card__name">${esc(n)}</p>
         <p class="team-card__role">${esc(r)}</p>
         <p class="team-card__bio">${esc(b)}</p>
@@ -196,7 +196,7 @@ out('services.html', layout({
   description: 'Surgical and non-invasive treatments with natural results: liposuction, rhinoplasty, otoplasty, mammoplasty and meloplasty.',
   active: 'services',
   body: `
-<section class="services-hero" style="background-image:url(${A}bg-services.png)">
+<section class="services-hero" style="background-image:url(${A}bg-services.webp)">
   <div class="container services-hero__inner">
     <div class="services-hero__text">
       <p class="eyebrow">OUR SERVICES</p>
@@ -224,7 +224,7 @@ out('services.html', layout({
   <div class="container stack-32">
     <div class="heading heading--left"><h2 class="h2">Get to know each procedure</h2><p class="lead">What to expect, step by step</p></div>
     ${SERVICES.map((s) => `<a class="svc-detail" href="${s.slug}.html">
-      <img class="svc-detail__photo" src="${A}${s.photo}.png" alt="${esc(s.name)}" loading="lazy">
+      <img class="svc-detail__photo" src="${A}${s.photo}.webp" alt="${esc(s.name)}" loading="lazy">
       <div class="svc-detail__info">
         <p class="svc-detail__cat">${esc(s.category)}</p>
         <h3 class="svc-detail__name">${esc(s.name)}</h3>
@@ -283,7 +283,7 @@ out('contact.html', layout({
   description: 'Write to us, call us or visit our clinic in Springfield. We answer every message within 24 hours.',
   active: 'contact',
   body: `
-<section class="contact-hero" style="background-image:linear-gradient(58.47deg, rgba(191,136,115,.88) -1.95%, rgba(123,67,41,.88) 102.34%), url(${A}contact-hero.png)">
+<section class="contact-hero" style="background-image:linear-gradient(58.47deg, rgba(191,136,115,.88) -1.95%, rgba(123,67,41,.88) 102.34%), url(${A}contact-hero.webp)">
   <div class="container center">
     <p class="eyebrow">CONTACT US</p>
     <h1 class="h1">Let’s talk about your transformation</h1>
@@ -357,10 +357,10 @@ for (const s of SERVICES) {
       <p class="body-16">${esc(p.intro)}</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="contact.html#form">Book a Consultation</a>
-        <a class="btn btn--tan" href="services.html#testimonials">See Before &amp; After</a>
+        <a class="btn btn--tan" href="services.html#testimonials">Read Patient Stories</a>
       </div>
     </div>
-    <img class="split__img rounded" src="${A}${s.photo}.png" alt="${esc(s.name)}">
+    <img class="split__img rounded" src="${A}${s.photo}.webp" alt="${esc(s.name)}">
   </div>
 </section>
 
@@ -387,7 +387,7 @@ for (const s of SERVICES) {
 
 <section class="section">
   <div class="container split">
-    <img class="split__img rounded" src="${A}lipo-consult.png" alt="Patient consultation with a specialist" loading="lazy">
+    <img class="split__img rounded" src="${A}lipo-consult.webp" alt="Patient consultation with a specialist" loading="lazy">
     <div class="split__text stack-20">
       <h2 class="h2">Is it right for you?</h2>
       <p class="lead">You may be a good candidate if…</p>
@@ -412,7 +412,7 @@ for (const s of SERVICES) {
         <p class="lead">What to expect after ${s.name.toLowerCase()}</p>
         <p class="body-17">Every body heals at its own pace. Our team will be with you during the whole process, with scheduled check-ups and a 24/7 phone line for any question.</p>
       </div>
-      <img class="split__img rounded" src="${A}lipo-recovery.png" alt="Patient resting during recovery with a nurse" loading="lazy">
+      <img class="split__img rounded" src="${A}lipo-recovery.webp" alt="Patient resting during recovery with a nurse" loading="lazy">
     </div>
     ${stepCards(p.timeline.map(([n, b]) => [n, '', b]), { light: true })}
   </div>
