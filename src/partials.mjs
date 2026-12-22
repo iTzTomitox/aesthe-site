@@ -56,7 +56,7 @@ export function footer() {
   </div>
   <div class="footer__mid container">
     <nav class="footer__nav" aria-label="Footer">
-      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="contact.html">Contact us</a>
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="contact.html">Contact Us</a>
     </nav>
     <div class="footer__social">
       <a href="#" aria-label="Instagram"><img src="${A}instagram.svg" alt="" width="32" height="32"></a>
@@ -68,7 +68,10 @@ export function footer() {
   <div class="footer__line"></div>
   <div class="footer__bottom container">
     <div class="footer__legal"><a href="#">Terms Of Use</a><a href="#">Privacy Policy</a></div>
-    <p class="footer__copy">Copyright © 2025 AESTHÉ. All Rights Reserved</p>
+    <p class="footer__copy">Copyright © 2026 AESTHÉ. All Rights Reserved</p>
+  </div>
+  <div class="footer__credit container">
+    <p>Concept project: AESTHÉ is a fictional clinic. Website designed and built by <a href="https://portfolio-tomas-beron.vercel.app" target="_blank" rel="noopener">Tomas Beron</a>.</p>
   </div>
 </footer>`;
 }
@@ -98,7 +101,7 @@ ${footer()}
 `;
 }
 
-export function serviceCard(s, { lorem = false } = {}) {
+export function serviceCard(s) {
   return `<a class="svc-card" href="${s.slug}.html">
   ${serviceIcon(s.slug)}
   <h3 class="svc-card__name">${s.name}</h3>
@@ -139,10 +142,10 @@ export function contactCards() {
     <span class="contact-card__title">Find Us</span>
     <span class="contact-card__text">1432 W Elm Street, Suite 105<br>Springfield, IL 62704</span>
   </a>
-  <a class="contact-card" href="tel:+13055559482">
+  <a class="contact-card" href="tel:+12175550148">
     <span class="contact-card__icon"><img src="${A}icon-phone.svg" alt="" style="inset:12.5%"></span>
     <span class="contact-card__title">Call Us</span>
-    <span class="contact-card__text">+1 (305) 555-9482</span>
+    <span class="contact-card__text">+1 (217) 555-0148</span>
   </a>
 </div>`;
 }
@@ -151,7 +154,7 @@ export function mapForm() {
   return `<div class="map-form" id="form">
   <img class="map-form__map" src="${A}map.png" alt="Map showing the clinic location at 1432 W Elm Street" loading="lazy">
   <form class="map-form__form" data-form>
-    <h3 class="map-form__title">Star Your Transformation</h3>
+    <h3 class="map-form__title">Start Your Transformation</h3>
     <label class="field"><span class="sr-only">Full Name</span><input name="name" type="text" placeholder="Full Name" required autocomplete="name"></label>
     <label class="field"><span class="sr-only">Email Address</span><input name="email" type="email" placeholder="Email Address" required autocomplete="email"></label>
     <label class="field"><span class="sr-only">Phone Number</span><input name="phone" type="tel" placeholder="Phone Number" autocomplete="tel"></label>
@@ -166,11 +169,11 @@ export function newsletter() {
   return `<section class="newsletter">
   <div class="newsletter__inner container">
     <h2 class="newsletter__title">Want to stay up to date? Subscribe to <span>Our Newsletter.</span></h2>
-    <p class="newsletter__text">Access the best of the world of aesthetics, without leaving your home. Only on your inbox.</p>
+    <p class="newsletter__text">Access the best of the world of aesthetics, without leaving your home. Straight to your inbox.</p>
     <form class="subscribe" data-form>
       <label class="sr-only" for="nl-email">Email</label>
       <input id="nl-email" type="email" name="email" placeholder="Email*" required autocomplete="email">
-      <button class="btn btn--primary" type="submit">Suscribe</button>
+      <button class="btn btn--primary" type="submit">Subscribe</button>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>

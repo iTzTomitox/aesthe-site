@@ -292,9 +292,8 @@ export const TESTIMONIALS = [
     text: '"I decided to get a facelift, and it was the best choice. I regained my freshness without losing my essence. My friends didn\'t notice I had surgery; they just told me I looked better."',
   },
   {
-    // Fourth slide exactly as it is in the Figma file (placeholder content).
-    name: '4',
+    name: 'Valentina R.',
     avatar: 'avatar-3',
-    text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to",
+    text: '"I had my rhinoplasty after years of thinking about it. The 3D simulation helped me feel sure before surgery, and the result looks completely natural. I can finally breathe well, and I love my profile."',
   },
 ];

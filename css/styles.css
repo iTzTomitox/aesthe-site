@@ -139,6 +139,8 @@ button, input, textarea { font: inherit; color: inherit; }
 .footer__bottom { display: flex; justify-content: space-between; margin-top: 56px; color: var(--grey); font-size: 16px; line-height: normal; }
 .footer__legal { display: flex; gap: 24px; }
 .footer__copy { margin-right: -17px; }
+.footer__credit { margin-top: 24px; color: var(--grey); font-size: 14px; line-height: 1.5; }
+.footer__credit a { color: var(--primary); text-decoration: underline; }
 
 /* ------------------------------------------------------------ Icons */
 .svc-icon { position: relative; display: block; width: 56px; height: 56px; flex: none; }
@@ -275,7 +277,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* ------------------------------------------------------------ Newsletter */
 .newsletter {
   display: flex; align-items: flex-start; min-height: 811px; padding-top: 176px;
-  background: var(--primary) url(../assets/bg-newsletter.png) center 25% / cover no-repeat;
+  background: var(--primary) url(../assets/bg-newsletter.webp) center 25% / cover no-repeat;
   color: var(--secondary); text-align: center;
 }
 .newsletter__inner { display: flex; flex-direction: column; align-items: center; }
@@ -529,6 +531,7 @@ body:not(.page-home) .newsletter__text, body:not(.page-home) .subscribe { margin
   .footer__social { display: none; }
   .footer__line { margin: 24px var(--pad-x) 0; }
   .footer__bottom { flex-direction: column; gap: 24px; margin-top: 24px; font-size: 11px; }
+  .footer__credit { font-size: 11px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
