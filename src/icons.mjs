@@ -91,7 +91,9 @@ function parts(name) {
   return ICON_PARTS[name]
     .map(
       ([file, [t, r, b, l]]) =>
-        `<img class="vec" src="${A}${file}.svg" alt="" style="inset:${t}% ${r}% ${b}% ${l}%">`
+        // Explicit width/height: an <img> keeps its intrinsic size even with all four insets set,
+        // which blew the small vector parts up to the full icon width.
+        `<img class="vec" src="${A}${file}.svg" alt="" style="top:${t}%;left:${l}%;width:${+(100 - l - r).toFixed(2)}%;height:${+(100 - t - b).toFixed(2)}%">`
     )
     .join('');
 }
