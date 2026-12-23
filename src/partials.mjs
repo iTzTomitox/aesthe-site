@@ -1,5 +1,13 @@
 import { logo, serviceIcon } from './icons.mjs';
 import { SERVICES, TESTIMONIALS, JOURNEY } from './data.mjs';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
+// Version the stylesheet and script by content so browsers fetch the new file after each change.
+const ver = (file) =>
+  createHash('sha1').update(readFileSync(new URL(`../${file}`, import.meta.url))).digest('hex').slice(0, 8);
+const CSS_V = ver('css/styles.css');
+const JS_V = ver('js/main.js');
 
 const A = 'assets/';
 
@@ -87,7 +95,7 @@ export function layout({ title, description, active, body, bodyClass = '' }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Montserrat:wght@400&family=Open+Sans:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=${CSS_V}">
 </head>
 <body class="${bodyClass}">
 ${header(active)}
@@ -95,7 +103,7 @@ ${header(active)}
 ${body}
 </main>
 ${footer()}
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=${JS_V}" defer></script>
 </body>
 </html>
 `;
