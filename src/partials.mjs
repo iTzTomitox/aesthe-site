@@ -185,7 +185,7 @@ export function faqList(items) {
   ${items
     .map(
       ([q, a], i) => `<details class="faq__item"${i === 0 ? ' open' : ''}>
-    <summary><span>${esc(q)}</span><span class="faq__dash" aria-hidden="true">—</span></summary>
+    <summary><span>${esc(q)}</span><span class="faq__dash" aria-hidden="true"></span></summary>
     <p>${esc(a)}</p>
   </details>`
     )
